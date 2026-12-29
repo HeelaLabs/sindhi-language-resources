@@ -1,0 +1,1486 @@
+{
+  "language": "sindhi",
+  "count": 185,
+  "resources": [
+    {
+      "title": "Named Entity Recognition System for Sindhi Language",
+      "url": "https://doi.org/10.1007/978-3-319-95450-9_20",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2018",
+      "license": null
+    },
+    {
+      "title": "Example Based Machine Translation System for Hindi-Sindhi Language Pair",
+      "url": "https://doi.org/10.1007/978-981-96-8796-1_37",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2025-11-16",
+      "license": null
+    },
+    {
+      "title": "SiNFluD: A novel benchmark dataset for sindhi figurative language classification",
+      "url": "https://doi.org/10.1016/j.dib.2026.113294",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-08",
+      "license": null
+    },
+    {
+      "title": "Design and Development of Unsupervised Stemmer for Sindhi Language",
+      "url": "https://doi.org/10.1016/j.procs.2020.03.212",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2020",
+      "license": null
+    },
+    {
+      "title": "Performance Evaluation of ASR for Isolated Words in Sindhi Language",
+      "url": "https://doi.org/10.1109/icac347590.2019.9036823",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2019-12",
+      "license": null
+    },
+    {
+      "title": "Morphology: Sindhi morphological analysis for natural language processing applications",
+      "url": "https://doi.org/10.1109/icecube.2016.7495248",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2016-04",
+      "license": null
+    },
+    {
+      "title": "Sindhi Language Processing: A survey",
+      "url": "https://doi.org/10.1109/icieect.2017.7916560",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2017-04",
+      "license": null
+    },
+    {
+      "title": "Designing XML tag based Sindhi language corpus",
+      "url": "https://doi.org/10.1109/icomet.2018.8346381",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2018-03",
+      "license": null
+    },
+    {
+      "title": "Enhancing Whisper for Low Resource Sindhi Language",
+      "url": "https://doi.org/10.1109/icomet69771.2026.11591966",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-05-22",
+      "license": null
+    },
+    {
+      "title": "Rule Based Part of Speech Tagging of Sindhi Language",
+      "url": "https://doi.org/10.1109/icsap.2010.27",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2010-02",
+      "license": null
+    },
+    {
+      "title": "Perception of syllables pitch contour in Sindhi language",
+      "url": "https://doi.org/10.1109/nlpke.2009.5313743",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2009-09",
+      "license": null
+    },
+    {
+      "title": "Translations and commentaries of the Qurʾān in Sindhi Language",
+      "url": "https://doi.org/10.1163/18778372-01601015",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "1963-07-04",
+      "license": null
+    },
+    {
+      "title": "Note on Sindhi Language and Transliteration",
+      "url": "https://doi.org/10.1515/9781785330827-004",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2022-12-31",
+      "license": null
+    },
+    {
+      "title": "Multilingualism and language decay: the case of Indian Sindhi",
+      "url": "https://doi.org/10.1515/ijsl.1989.75.55",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "1989",
+      "license": null
+    },
+    {
+      "title": "Morphology-Assisted Sindhi Text Analysis for Natural Language Processing Applications",
+      "url": "https://doi.org/10.17485/ijst/v16i35.1719",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2023-09-26",
+      "license": null
+    },
+    {
+      "title": "To Build Corpus of Sindhi Language",
+      "url": "https://doi.org/10.17993/3ctecno.2019.specialissue2.100-115",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2019-05-17",
+      "license": null
+    },
+    {
+      "title": "Developing language technology tools and resources for a resource-poor language: Sindhi",
+      "url": "https://doi.org/10.18653/v1/n16-2008",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2016",
+      "license": null
+    },
+    {
+      "title": "Content Analysis of Language Textbooks (English, Urdu, Sindhi) for Inclusivity",
+      "url": "https://doi.org/10.20547/jess0611806104",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2018-03",
+      "license": null
+    },
+    {
+      "title": "Ontology based Semantic Analysis framework in Sindhi Language",
+      "url": "https://doi.org/10.21015/vtse.v13i1.2080",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2025-03-31",
+      "license": null
+    },
+    {
+      "title": "The Sindhi Language: A Journey Through Time",
+      "url": "https://doi.org/10.2139/ssrn.5100613",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2025",
+      "license": null
+    },
+    {
+      "title": "Internal migration and changes in language repertoire among Sindhi youth",
+      "url": "https://doi.org/10.22363/2687-0088-34258",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2023-12-15",
+      "license": null
+    },
+    {
+      "title": "Translations and Commentaries of the Qur'an in Sindhi Language",
+      "url": "https://doi.org/10.2307/1580264",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "1963-12-31",
+      "license": null
+    },
+    {
+      "title": "Language and Politics in a Pakistan Province: The Sindhi Language Movement",
+      "url": "https://doi.org/10.2307/2645724",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "1995-11-01",
+      "license": null
+    },
+    {
+      "title": "Note on Sindhi Language and Transliteration",
+      "url": "https://doi.org/10.2307/j.ctvswx7d4.6",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2016-10-01",
+      "license": null
+    },
+    {
+      "title": "CAPTCHA Design: A Novel Security Method using Sindhi Language",
+      "url": "https://doi.org/10.30534/ijatcse/2021/901032021",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2021-06-15",
+      "license": null
+    },
+    {
+      "title": "Multimedia Based e-Learning for Educating Children in Sindhi Language",
+      "url": "https://doi.org/10.30537/sjcms.v4i1.518",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2020",
+      "license": null
+    },
+    {
+      "title": "Sindhi Language",
+      "url": "https://doi.org/10.32388/65h6kj",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2020-02-02",
+      "license": null
+    },
+    {
+      "title": "Extractive Text Summarization-Based Framework for Sindhi Language",
+      "url": "https://doi.org/10.33411/ijist/1371",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2025-05-19",
+      "license": null
+    },
+    {
+      "title": "Exploring the phonological and grammatical distinctiveness of the Sindhi language",
+      "url": "https://doi.org/10.33545/27068919.2025.v7.i2a.1382",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2025-02-01",
+      "license": null
+    },
+    {
+      "title": "A Brief Review of Research on the Sindhi Language",
+      "url": "https://doi.org/10.47205/makhz.2021%282-iv%2944",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2021-12-31",
+      "license": null
+    },
+    {
+      "title": "Perceptions of Sindhi Intelligentsia towards English Language learning",
+      "url": "https://doi.org/10.51872/prjah.vol4.iss2.224",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2022-11-05",
+      "license": null
+    },
+    {
+      "title": "Language Policy and Its Consequences on Sindhi Language Teaching in Sindh, Pakistan",
+      "url": "https://doi.org/10.5539/ijel.v8n5p135",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2018-05-23",
+      "license": null
+    },
+    {
+      "title": "TPTS: Text pre-processing Techniques for Sindhi Language",
+      "url": "https://doi.org/10.58619/pjest.v4i3.89",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2023-06-28",
+      "license": null
+    },
+    {
+      "title": "Speech to Text by Using the Sindhi Language",
+      "url": "https://doi.org/10.58921/ijaims.v1i1.21",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2022-09-09",
+      "license": null
+    },
+    {
+      "title": "THE SINDHI TOKEN TAX: ORTHOGRAPHIC PENALTY AND TOKENIZATION INEQUITY BETWEEN ENGLISH AND SINDHI IN LARGE LANGUAGE MODELS",
+      "url": "https://doi.org/10.59075/jsrd.v7i8.547",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-10-01",
+      "license": null
+    },
+    {
+      "title": "English Language Dominance and Native Language Sustainability: A Quantitative Analysis of Sindhi Speakers’ Perceptions",
+      "url": "https://doi.org/10.70670/sra.v3i4.1483",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2025-12-25",
+      "license": null
+    },
+    {
+      "title": "A Brief Introduction to the Sindhi Language: A Research Overview",
+      "url": "https://doi.org/10.71317/rjsa.003.05.0817",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2025-09-30",
+      "license": null
+    },
+    {
+      "title": "Exploring Reasons on Lexical Borrowing from English Language (L2) to Sindhi Language (L1)",
+      "url": "https://doi.org/10.7176/jlll/83-03",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2021-11",
+      "license": null
+    },
+    {
+      "title": "Exploring Language Attitudes of Undergraduate English Language Learners Towards Sindhi (L1) and English (L2)",
+      "url": "https://doi.org/10.7176/jlll/84-02",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2021-12",
+      "license": null
+    },
+    {
+      "title": "sindhi-arabic-script-diacritization-engine",
+      "url": "https://github.com/abhistorm/sindhi-arabic-script-diacritization-engine",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-29",
+      "license": "MIT"
+    },
+    {
+      "title": "sindhi-nlp",
+      "url": "https://github.com/alinawazcode/sindhi-nlp",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-10-01",
+      "license": "MIT"
+    },
+    {
+      "title": "sindhi-tokenizer",
+      "url": "https://github.com/alinawazcode/sindhi-tokenizer",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-10-20",
+      "license": "MIT"
+    },
+    {
+      "title": "Sindhi_Sentiment_dataset",
+      "url": "https://github.com/alinawazcode/Sindhi_Sentiment_dataset",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-06-19",
+      "license": null
+    },
+    {
+      "title": "apl-aadil_nazar_sindhi_nlp",
+      "url": "https://github.com/AmmarBasha2011/apl-aadil_nazar_sindhi_nlp",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-24",
+      "license": null
+    },
+    {
+      "title": "sindhi-cross-script-rag",
+      "url": "https://github.com/anamta-Batool2/sindhi-cross-script-rag",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-11-25",
+      "license": null
+    },
+    {
+      "title": "Category-based-Sentiment-Analysis-of-Sindhi-News-Headlines",
+      "url": "https://github.com/Anjali-Chebathina/Category-based-Sentiment-Analysis-of-Sindhi-News-Headlines",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-10-21",
+      "license": null
+    },
+    {
+      "title": "sindhi-JEV",
+      "url": "https://github.com/ArsalanKaleem/sindhi-JEV",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-11-22",
+      "license": "Apache-2.0"
+    },
+    {
+      "title": "sindhi-llm",
+      "url": "https://github.com/damonchandio/sindhi-llm",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-11-10",
+      "license": null
+    },
+    {
+      "title": "sindhi-voice",
+      "url": "https://github.com/GhouseMoinuddin/sindhi-voice",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-11-27",
+      "license": null
+    },
+    {
+      "title": "Agtay-Sindhi-Word-Prediction",
+      "url": "https://github.com/Hellosindh/Agtay-Sindhi-Word-Prediction",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-27",
+      "license": "MIT"
+    },
+    {
+      "title": "sindhi-ocr",
+      "url": "https://github.com/Hellosindh/sindhi-ocr",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-11-24",
+      "license": null
+    },
+    {
+      "title": "sindhi-urdu-text-tools",
+      "url": "https://github.com/imarsalansyed/sindhi-urdu-text-tools",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-04",
+      "license": "MIT"
+    },
+    {
+      "title": "Sindhi-Spell-Checker",
+      "url": "https://github.com/Javeria05-Jatoi/Sindhi-Spell-Checker",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-11-15",
+      "license": null
+    },
+    {
+      "title": "SiHSOLD-3K-Sindhi-Hate-Speech",
+      "url": "https://github.com/kashifaliturk/SiHSOLD-3K-Sindhi-Hate-Speech",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-04",
+      "license": null
+    },
+    {
+      "title": "sindhi-keyboard",
+      "url": "https://github.com/khubiadahmed-hue/sindhi-keyboard",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-24",
+      "license": null
+    },
+    {
+      "title": "Sindhi-News-Sentiment-Analysis",
+      "url": "https://github.com/Nithyasri-k/Sindhi-News-Sentiment-Analysis",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-11-18",
+      "license": null
+    },
+    {
+      "title": "sindhi-asr",
+      "url": "https://github.com/Sahillatif0/sindhi-asr",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-17",
+      "license": null
+    },
+    {
+      "title": "sindhi-tts",
+      "url": "https://github.com/Sahillatif0/sindhi-tts",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-25",
+      "license": null
+    },
+    {
+      "title": "sindhi-poetic-keyboard-",
+      "url": "https://github.com/shahbazdeedar555-tech/sindhi-poetic-keyboard-",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-09-19",
+      "license": null
+    },
+    {
+      "title": "zayn-sindhi-pro",
+      "url": "https://github.com/Zayndev77/zayn-sindhi-pro",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Sindhi",
+      "date": "2026-12-19",
+      "license": "OFL-1.1"
+    },
+    {
+      "title": "whisper-medium-sindhi-lora",
+      "url": "https://huggingface.co/aahanlulla18/whisper-medium-sindhi-lora",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-08-29",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "omni-asr-llm-7b-sindhi-cv25FT",
+      "url": "https://huggingface.co/Ahmad990/omni-asr-llm-7b-sindhi-cv25FT",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-06-23",
+      "license": null
+    },
+    {
+      "title": "mt5-sindhi-qa-sdquad",
+      "url": "https://huggingface.co/alinawazmahar/mt5-sindhi-qa-sdquad",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-06-07",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "sindhi-sentiment",
+      "url": "https://huggingface.co/alinawazmahar/sindhi-sentiment",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-04-25",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-sentiment-xlmr",
+      "url": "https://huggingface.co/alinawazmahar/sindhi-sentiment-xlmr",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-13",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-tokenizer",
+      "url": "https://huggingface.co/alinawazmahar/sindhi-tokenizer",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-20",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "nllb600m-sindhi-dsm5-terms",
+      "url": "https://huggingface.co/Aounali/nllb600m-sindhi-dsm5-terms",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-13",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "sindhi",
+      "url": "https://huggingface.co/BuzzASR/sindhi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-08",
+      "license": "mit"
+    },
+    {
+      "title": "translate-it2-hindi-sindhi",
+      "url": "https://huggingface.co/COIL-D/translate-it2-hindi-sindhi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-29",
+      "license": "mit"
+    },
+    {
+      "title": "translate-it2-sindhi-hindi",
+      "url": "https://huggingface.co/COIL-D/translate-it2-sindhi-hindi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-29",
+      "license": "mit"
+    },
+    {
+      "title": "translate-nllb-hindi-sindhi",
+      "url": "https://huggingface.co/COIL-D/translate-nllb-hindi-sindhi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-29",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "translate-nllb-sindhi-hindi",
+      "url": "https://huggingface.co/COIL-D/translate-nllb-sindhi-hindi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-29",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "qwen2.5-sindhi-chat",
+      "url": "https://huggingface.co/DanishMahdi/qwen2.5-sindhi-chat",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-09-21",
+      "license": null
+    },
+    {
+      "title": "Sindhi_News_cat",
+      "url": "https://huggingface.co/DanishMahdi/Sindhi_News_cat",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2025-07-04",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-corpus-505m",
+      "url": "https://huggingface.co/datasets/aakashMeghwar01/sindhi-corpus-505m",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-03-04",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "sindhi-corpus-clean",
+      "url": "https://huggingface.co/datasets/aakashMeghwar01/sindhi-corpus-clean",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-06-18",
+      "license": null
+    },
+    {
+      "title": "sindhi-corpus-langid-clean",
+      "url": "https://huggingface.co/datasets/aakashMeghwar01/sindhi-corpus-langid-clean",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-06-19",
+      "license": null
+    },
+    {
+      "title": "Sindhi-Intelligence-Core-SFT",
+      "url": "https://huggingface.co/datasets/aakashMeghwar01/Sindhi-Intelligence-Core-SFT",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-03-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sindhi_Sentiment_dataset",
+      "url": "https://huggingface.co/datasets/alinawazmahar/Sindhi_Sentiment_dataset",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-05-31",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "Sindhi_Mega_Corpus_118_Million_Tokens",
+      "url": "https://huggingface.co/datasets/ambile-official/Sindhi_Mega_Corpus_118_Million_Tokens",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2025-11-10",
+      "license": "lgpl-3.0"
+    },
+    {
+      "title": "Sindhi-texts-big-dataset",
+      "url": "https://huggingface.co/datasets/arnizamani/Sindhi-texts-big-dataset",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-01-19",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-morph-gold",
+      "url": "https://huggingface.co/datasets/ArsalanKaleem/sindhi-morph-gold",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-11",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "Telugu-LLM-Labs___sindhi_alpaca_yahma_cleaned_filtered",
+      "url": "https://huggingface.co/datasets/communityai/Telugu-LLM-Labs___sindhi_alpaca_yahma_cleaned_filtered",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2024-04-08",
+      "license": null
+    },
+    {
+      "title": "Sindhi_Legal_1",
+      "url": "https://huggingface.co/datasets/DanishMahdi/Sindhi_Legal_1",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2025-06-12",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sindhi-Open-Lexicon",
+      "url": "https://huggingface.co/datasets/Deshsindhu12/Sindhi-Open-Lexicon",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-08-20",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "plaintext-wikipedia-full-sindhi",
+      "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sindhi",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-15",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "Sindhi-OCR-Benchmark",
+      "url": "https://huggingface.co/datasets/hellosindh/Sindhi-OCR-Benchmark",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-29",
+      "license": null
+    },
+    {
+      "title": "sindhi-pretraining-corpus",
+      "url": "https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-03-21",
+      "license": null
+    },
+    {
+      "title": "sindhi-pretraining-corpus-part1",
+      "url": "https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part1",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-03-24",
+      "license": null
+    },
+    {
+      "title": "sindhi-pretraining-corpus-part1-cleaned",
+      "url": "https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part1-cleaned",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-03-29",
+      "license": null
+    },
+    {
+      "title": "sindhi-pretraining-corpus-part2",
+      "url": "https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part2",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-03-23",
+      "license": null
+    },
+    {
+      "title": "sindhi-pretraining-corpus-part3",
+      "url": "https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part3",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-03-23",
+      "license": null
+    },
+    {
+      "title": "sindhi-sft-corpus-part1",
+      "url": "https://huggingface.co/datasets/jamalimubashirali/sindhi-sft-corpus-part1",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-09-13",
+      "license": null
+    },
+    {
+      "title": "Sindhi-Abstractive-Summarization-100",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-Abstractive-Summarization-100",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-27",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "Sindhi-Assistant-IFT-1500",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-Assistant-IFT-1500",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-27",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sindhi-Benchmark-100-Gemini-Argon",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-Benchmark-100-Gemini-Argon",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-02",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-gemma4-nextgen-cpt-corpus",
+      "url": "https://huggingface.co/datasets/Kashif786/sindhi-gemma4-nextgen-cpt-corpus",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-24",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-gemma4-nextgen-sft-v3",
+      "url": "https://huggingface.co/datasets/Kashif786/sindhi-gemma4-nextgen-sft-v3",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-24",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-gold-corpus-mlm",
+      "url": "https://huggingface.co/datasets/Kashif786/sindhi-gold-corpus-mlm",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-15",
+      "license": null
+    },
+    {
+      "title": "Sindhi-Instruct-And-Purity-Bench-200",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-Instruct-And-Purity-Bench-200",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-26",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "Sindhi-MultiChunk-Edge-RAG-45",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-MultiChunk-Edge-RAG-45",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-26",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "sindhi-multilingual-gold-corpus-raw",
+      "url": "https://huggingface.co/datasets/Kashif786/sindhi-multilingual-gold-corpus-raw",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-07",
+      "license": "mit"
+    },
+    {
+      "title": "Sindhi-MultiTask-RAG-QA-80",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-MultiTask-RAG-QA-80",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-26",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "Sindhi-Wikipedia-Clean-CPT-2026",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-Wikipedia-Clean-CPT-2026",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-19",
+      "license": "mit"
+    },
+    {
+      "title": "Sindhi-Wikipedia-RAG-Benchmark-100",
+      "url": "https://huggingface.co/datasets/Kashif786/Sindhi-Wikipedia-RAG-Benchmark-100",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-02",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "Sindhi-Handwritten-Alphabets",
+      "url": "https://huggingface.co/datasets/maddy2104/Sindhi-Handwritten-Alphabets",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2025-05-26",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "Sindhi-sentiment-analysis-dataset-100k",
+      "url": "https://huggingface.co/datasets/Mahnoornaz/Sindhi-sentiment-analysis-dataset-100k",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-07-08",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi_alpaca_yc_filtered",
+      "url": "https://huggingface.co/datasets/mahwizzzz/sindhi_alpaca_yc_filtered",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2024-03-25",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-ner",
+      "url": "https://huggingface.co/datasets/mirfan899/sindhi-ner",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2025-03-21",
+      "license": "mit"
+    },
+    {
+      "title": "Sindhi-Reasoning-Chat-Dataset",
+      "url": "https://huggingface.co/datasets/nassimjp/Sindhi-Reasoning-Chat-Dataset",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-23",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "kakugo-snd",
+      "url": "https://huggingface.co/datasets/ptrdvn/kakugo-snd",
+      "type": "dataset",
+      "evidence": "Publisher language tag snd",
+      "date": "2026-01-27",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "alpaca-sindhi-cleaned",
+      "url": "https://huggingface.co/datasets/saillab/alpaca-sindhi-cleaned",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2024-09-20",
+      "license": null
+    },
+    {
+      "title": "alpaca_sindhi_taco",
+      "url": "https://huggingface.co/datasets/saillab/alpaca_sindhi_taco",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2024-06-04",
+      "license": null
+    },
+    {
+      "title": "Sindhi_OCR",
+      "url": "https://huggingface.co/datasets/Sanapalijo/Sindhi_OCR",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-07-10",
+      "license": null
+    },
+    {
+      "title": "sindhi_sentiment",
+      "url": "https://huggingface.co/datasets/Sanapalijo/sindhi_sentiment",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-07-08",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "sindhi-corpus-v3-enhanced-mini",
+      "url": "https://huggingface.co/datasets/shaikhsalman/sindhi-corpus-v3-enhanced-mini",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-04-23",
+      "license": null
+    },
+    {
+      "title": "sindhi-instruct-dataset",
+      "url": "https://huggingface.co/datasets/shaikhsalman/sindhi-instruct-dataset",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-04-22",
+      "license": null
+    },
+    {
+      "title": "sindhi-llm-corpus",
+      "url": "https://huggingface.co/datasets/shaikhsalman/sindhi-llm-corpus",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-04-22",
+      "license": null
+    },
+    {
+      "title": "Sindhi-NLP-Corpus",
+      "url": "https://huggingface.co/datasets/sherrycodes911/Sindhi-NLP-Corpus",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-06-27",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "Sindhi-Open-Lexicon",
+      "url": "https://huggingface.co/datasets/SindhiLanguageorg/Sindhi-Open-Lexicon",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-05-13",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "sindhi-text-corpus",
+      "url": "https://huggingface.co/datasets/wafaali786/sindhi-text-corpus",
+      "type": "dataset",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-18",
+      "license": null
+    },
+    {
+      "title": "sindhi-gemma4-grand-dataset",
+      "url": "https://huggingface.co/datasets/zahidshar19/sindhi-gemma4-grand-dataset",
+      "type": "dataset",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-21",
+      "license": null
+    },
+    {
+      "title": "qwen3-sindhi-cpt",
+      "url": "https://huggingface.co/hellosindh/qwen3-sindhi-cpt",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-04-03",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "sindhi-bert-ner",
+      "url": "https://huggingface.co/hellosindh/sindhi-bert-ner",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-03-29",
+      "license": "mit"
+    },
+    {
+      "title": "Sindhi-OCR",
+      "url": "https://huggingface.co/hellosindh/Sindhi-OCR",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-06",
+      "license": "mit"
+    },
+    {
+      "title": "sindhi-tinyllama-tokenizer",
+      "url": "https://huggingface.co/jamalimubashirali/sindhi-tinyllama-tokenizer",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-03-31",
+      "license": null
+    },
+    {
+      "title": "Sindhi-Reasoning-Llama-3.1-8B-Instruct-LoRA",
+      "url": "https://huggingface.co/Kamyar-zeinalipour/Sindhi-Reasoning-Llama-3.1-8B-Instruct-LoRA",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-11",
+      "license": "llama3.1"
+    },
+    {
+      "title": "Sindhi-Reasoning-Llama-3.2-1B-Instruct-LoRA",
+      "url": "https://huggingface.co/Kamyar-zeinalipour/Sindhi-Reasoning-Llama-3.2-1B-Instruct-LoRA",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-11",
+      "license": "llama3.2"
+    },
+    {
+      "title": "Sindhi-Reasoning-Llama-3.2-3B-Instruct-LoRA",
+      "url": "https://huggingface.co/Kamyar-zeinalipour/Sindhi-Reasoning-Llama-3.2-3B-Instruct-LoRA",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-11",
+      "license": "llama3.2"
+    },
+    {
+      "title": "Sindhi-Reasoning-Mistral-7B-Instruct-v0.3-LoRA",
+      "url": "https://huggingface.co/Kamyar-zeinalipour/Sindhi-Reasoning-Mistral-7B-Instruct-v0.3-LoRA",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-11",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sindhi-Reasoning-Mistral-Nemo-Instruct-2407-LoRA",
+      "url": "https://huggingface.co/Kamyar-zeinalipour/Sindhi-Reasoning-Mistral-Nemo-Instruct-2407-LoRA",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-11",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sindhi-Reasoning-Mistral-Small-24B-Instruct-2501-LoRA",
+      "url": "https://huggingface.co/Kamyar-zeinalipour/Sindhi-Reasoning-Mistral-Small-24B-Instruct-2501-LoRA",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-11",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "bert-base-multilingual-cased-sindhi-extended",
+      "url": "https://huggingface.co/Kashif786/bert-base-multilingual-cased-sindhi-extended",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-09",
+      "license": null
+    },
+    {
+      "title": "bert-base-multilingual-cased-sindhi-wordpiece",
+      "url": "https://huggingface.co/Kashif786/bert-base-multilingual-cased-sindhi-wordpiece",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-14",
+      "license": null
+    },
+    {
+      "title": "distilbert-base-multilingual-cased-sindhi-cpt",
+      "url": "https://huggingface.co/Kashif786/distilbert-base-multilingual-cased-sindhi-cpt",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-09-03",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "distilbert-base-multilingual-cased-sindhi-extended",
+      "url": "https://huggingface.co/Kashif786/distilbert-base-multilingual-cased-sindhi-extended",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-09",
+      "license": null
+    },
+    {
+      "title": "distilbert-base-multilingual-cased-sindhi-wordpiece",
+      "url": "https://huggingface.co/Kashif786/distilbert-base-multilingual-cased-sindhi-wordpiece",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-14",
+      "license": null
+    },
+    {
+      "title": "distilbert-base-multilingual-sindhi-extended-nocpt",
+      "url": "https://huggingface.co/Kashif786/distilbert-base-multilingual-sindhi-extended-nocpt",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-09-11",
+      "license": null
+    },
+    {
+      "title": "DistilmBERT-Base-Sindhi-Hate-Speech",
+      "url": "https://huggingface.co/Kashif786/DistilmBERT-Base-Sindhi-Hate-Speech",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "electra-base-discriminator-sindhi-extended",
+      "url": "https://huggingface.co/Kashif786/electra-base-discriminator-sindhi-extended",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-09",
+      "license": null
+    },
+    {
+      "title": "electra-base-discriminator-sindhi-wordpiece",
+      "url": "https://huggingface.co/Kashif786/electra-base-discriminator-sindhi-wordpiece",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-14",
+      "license": null
+    },
+    {
+      "title": "gemma-3-270m-sindhi",
+      "url": "https://huggingface.co/Kashif786/gemma-3-270m-sindhi",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-04-02",
+      "license": "gemma"
+    },
+    {
+      "title": "gemma-3-270m-sindhi-SFT",
+      "url": "https://huggingface.co/Kashif786/gemma-3-270m-sindhi-SFT",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-04-05",
+      "license": null
+    },
+    {
+      "title": "gemma-4-132k-sindhi-optimal-tokenizer",
+      "url": "https://huggingface.co/Kashif786/gemma-4-132k-sindhi-optimal-tokenizer",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-03",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "gemma3-1b-sindhi-tokenizer",
+      "url": "https://huggingface.co/Kashif786/gemma3-1b-sindhi-tokenizer",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-03-08",
+      "license": "gemma"
+    },
+    {
+      "title": "mbert-base-sindhi-cpt",
+      "url": "https://huggingface.co/Kashif786/mbert-base-sindhi-cpt",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-09-04",
+      "license": null
+    },
+    {
+      "title": "mBERT-Base-Sindhi-Hate-Speech",
+      "url": "https://huggingface.co/Kashif786/mBERT-Base-Sindhi-Hate-Speech",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "mbert-sindhi-tokenizer",
+      "url": "https://huggingface.co/Kashif786/mbert-sindhi-tokenizer",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-02-21",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Mdistillbert-Sindhi-Hate-Speech",
+      "url": "https://huggingface.co/Kashif786/Mdistillbert-Sindhi-Hate-Speech",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "ModernBERT-base-sindhi-extended",
+      "url": "https://huggingface.co/Kashif786/ModernBERT-base-sindhi-extended",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-09",
+      "license": null
+    },
+    {
+      "title": "rembert-sindhi-extended",
+      "url": "https://huggingface.co/Kashif786/rembert-sindhi-extended",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-08-09",
+      "license": null
+    },
+    {
+      "title": "Sindhi-DistillMBERT-POS-NER-Sentiment",
+      "url": "https://huggingface.co/Kashif786/Sindhi-DistillMBERT-POS-NER-Sentiment",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-09-04",
+      "license": null
+    },
+    {
+      "title": "Sindhi-DistilmBERT-MultiTask",
+      "url": "https://huggingface.co/Kashif786/Sindhi-DistilmBERT-MultiTask",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-02",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "sindhi-gemma-4-E2B-it-128k-sft",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-128k-sft",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-27",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "sindhi-gemma-4-E2B-it-128k-sft-GGUF",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-128k-sft-GGUF",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-01",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "sindhi-gemma-4-E2B-it-132k-cpt",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-132k-cpt",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-22",
+      "license": "gemma"
+    },
+    {
+      "title": "sindhi-gemma-4-E2B-it-132k-sft",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-132k-sft",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-22",
+      "license": "gemma"
+    },
+    {
+      "title": "sindhi-gemma-4-E2B-it-132k-v2-sft",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-132k-v2-sft",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-25",
+      "license": "gemma"
+    },
+    {
+      "title": "sindhi-gemma-4-E2B-it-132k-v2-sft-GGUF",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-132k-v2-sft-GGUF",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-27",
+      "license": "gemma"
+    },
+    {
+      "title": "sindhi-gemma-4-E4B-it-132k-sft",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E4B-it-132k-sft",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-23",
+      "license": "gemma"
+    },
+    {
+      "title": "sindhi-gemma-4-E4B-it-132k-v2-sft",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E4B-it-132k-v2-sft",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-24",
+      "license": "gemma"
+    },
+    {
+      "title": "sindhi-gemma-4-E4B-it-132k-v2-sft-GGUF",
+      "url": "https://huggingface.co/Kashif786/sindhi-gemma-4-E4B-it-132k-v2-sft-GGUF",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-27",
+      "license": "gemma"
+    },
+    {
+      "title": "Sindhi-mBERT",
+      "url": "https://huggingface.co/Kashif786/Sindhi-mBERT",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-04",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sindhi-mBERT-136K-Sindhi-Hate-Speech",
+      "url": "https://huggingface.co/Kashif786/Sindhi-mBERT-136K-Sindhi-Hate-Speech",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sindhi-MBERT-POS-NER-Sentiment",
+      "url": "https://huggingface.co/Kashif786/Sindhi-MBERT-POS-NER-Sentiment",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-09-09",
+      "license": null
+    },
+    {
+      "title": "Sindhi-mDistilBERT",
+      "url": "https://huggingface.co/Kashif786/Sindhi-mDistilBERT",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-09-15",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "sindhi_wordpiece_20k_3M",
+      "url": "https://huggingface.co/Kashif786/sindhi_wordpiece_20k_3M",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-08-14",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "XLM-RoBERTa-Base-Sindhi-Hate-Speech",
+      "url": "https://huggingface.co/Kashif786/XLM-RoBERTa-Base-Sindhi-Hate-Speech",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "xlm-roberta-large-sindhi-extended",
+      "url": "https://huggingface.co/Kashif786/xlm-roberta-large-sindhi-extended",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-08-09",
+      "license": "mit"
+    },
+    {
+      "title": "xlm-roberta-sindhi-tokenizer",
+      "url": "https://huggingface.co/Kashif786/xlm-roberta-sindhi-tokenizer",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-02-21",
+      "license": "mit"
+    },
+    {
+      "title": "llama3-8b-sindhi-urdu-transliteration",
+      "url": "https://huggingface.co/mubeen1996/llama3-8b-sindhi-urdu-transliteration",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-04-16",
+      "license": null
+    },
+    {
+      "title": "llama3-8b-sindhi-urdu-transliteration-V2-q4km-gguf",
+      "url": "https://huggingface.co/mubeen1996/llama3-8b-sindhi-urdu-transliteration-V2-q4km-gguf",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-04-16",
+      "license": null
+    },
+    {
+      "title": "Sindhi-Pocket-TTS-Finetuned",
+      "url": "https://huggingface.co/Pavithra-246/Sindhi-Pocket-TTS-Finetuned",
+      "type": "model",
+      "evidence": "Language and task Sindhi",
+      "date": "2026-12-20",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "SampurNER_Sindhi_IndicBERTv2",
+      "url": "https://huggingface.co/prachuryyaIITG/SampurNER_Sindhi_IndicBERTv2",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-01-10",
+      "license": "mit"
+    },
+    {
+      "title": "kakugo-3B-snd",
+      "url": "https://huggingface.co/ptrdvn/kakugo-3B-snd",
+      "type": "model",
+      "evidence": "Publisher language tag snd",
+      "date": "2026-01-27",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "faster-whisper-medium-sindhi",
+      "url": "https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-17",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "faster-whisper-medium-sindhi-int8",
+      "url": "https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi-int8",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-17",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "sindhi-tts",
+      "url": "https://huggingface.co/sahillatif0/sindhi-tts",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-27",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "whisper-medium-sindhi",
+      "url": "https://huggingface.co/sahillatif0/whisper-medium-sindhi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-12-17",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "monolingual-tokenizer-native-snd-vocab-128000",
+      "url": "https://huggingface.co/Sai5480/monolingual-tokenizer-native-snd-vocab-128000",
+      "type": "model",
+      "evidence": "Publisher language tag snd",
+      "date": "2025-09-23",
+      "license": "mit"
+    },
+    {
+      "title": "Sindhi-Qwen2.5-7B",
+      "url": "https://huggingface.co/shaikhsalman/Sindhi-Qwen2.5-7B",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-04-22",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "qwen3-1.7b-sindhi-transliteration",
+      "url": "https://huggingface.co/shakeel143/qwen3-1.7b-sindhi-transliteration",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-28",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "nemo-sindhi-g2p-conformer",
+      "url": "https://huggingface.co/TBOGamer22/nemo-sindhi-g2p-conformer",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-08-15",
+      "license": "mit"
+    },
+    {
+      "title": "sarvavox-sindhi-v1",
+      "url": "https://huggingface.co/twomuchlabs/sarvavox-sindhi-v1",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-10-29",
+      "license": null
+    },
+    {
+      "title": "shruti-sindhi",
+      "url": "https://huggingface.co/udgamlabs/shruti-sindhi",
+      "type": "model",
+      "evidence": "Publisher language tag sd",
+      "date": "2026-11-06",
+      "license": "apache-2.0"
+    }
+  ]
+}
